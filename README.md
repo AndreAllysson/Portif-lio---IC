@@ -6,7 +6,8 @@
 ##  Projetos
 - A área dos projetos enumerei e fiz uma breve descrição de todos projetos que participei nesse primeiro período.
 
-
+## Contatos
+- Deixei no fim do portifólio as principais redes de contato profissionais que utilizo.
 
 
 
