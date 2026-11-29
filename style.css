@@ -1,10 +1,9 @@
-h1{
-    background-color: 
+body {
+    background-color: rgb(129, 163, 125);
 }
-
-
-    .menu {
+.menu {
 display: flex;
 justify-content: center;
 gap: 2rem;
+color: black;
 }
