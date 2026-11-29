@@ -19,3 +19,33 @@ color:
     margin-left: auto;    
     margin-right: auto; 
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1 {
+  text-align: center;
+}
+
+.sobre {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 20px;
+}
+
+.sobre h2 {
+  color: #0e4b1e;
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.sobre p {
+  max-width: 600px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #1f2937;
+}
