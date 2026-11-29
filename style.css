@@ -78,3 +78,18 @@ h1 {
   color: #0e4b1e;
   margin-bottom: 8px;
 }
+
+.links-contato {
+  margin-top: 15px;
+}
+
+.links-contato a {
+  color: #0e4b1e;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 12px; /* Dá o espaçamento entre os 3 links */
+}
+
+.links-contato a:hover {
+  text-decoration: underline; /* Mostra o sublinhado só quando passa o mouse */
+}
