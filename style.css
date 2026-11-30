@@ -3,14 +3,13 @@ html {
 }
 
 body {
-  background-color: #5C4033; /* Cor das laterais (fora das divisórias marrons) */
+  background-color: #e8e2d5; 
   margin: 0;
   padding: 0;
 }
 
-/* Coluna central verde com divisórias marrons contínuas (efeito | texto |) */
 .container {
-  background-color: #82a376; /* Fundo verde apenas na parte central */
+  background-color: #82a376; 
   max-width: 800px;
   min-height: 100vh;
   margin: 0 auto;
@@ -59,17 +58,23 @@ nav a:focus {
 }
 
 .sobre {
+  background-color: #FFFFFF; 
+  border: 3px solid #5c4033; 
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 40px 20px;
-  margin-top: 20px;
+  padding: 30px 25px;
+  max-width: 650px;
+  margin: 30px auto;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .sobre h2 {
-  color: #0e4b1e;
+  color: #5c4033;
   font-size: 1.8rem;
+  margin-top: 0;
   margin-bottom: 16px;
 }
 
@@ -78,6 +83,7 @@ nav a:focus {
   line-height: 1.6;
   font-size: 1.1rem;
   color: #1f2937;
+  margin-bottom: 0;
 }
 
 .secao {
@@ -95,18 +101,40 @@ nav a:focus {
   line-height: 1.5;
 }
 
+
 .projeto {
-  border: 1px solid #000000;
-  background-color: #5C4033;
-  border-radius: 8px;
-  padding: 15px;
-  margin-bottom: 15px;
-  color: #D7CCC8;
+  background-color: #FFFFFF; 
+  border: 3px solid #5c4033; 
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 .projeto h3 {
-  color: #ffffff;
-  margin-bottom: 8px;
+  color: #5c4033;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+.projeto p {
+  color: #1f2937;
+}
+
+.projeto a {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: #5c4033;
+  color: #FFFFFF;
+  padding: 6px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: 0.3s;
+}
+
+.projeto a:hover {
+  background-color: #3E2723;
 }
 
 .links-contato {
