@@ -1,11 +1,36 @@
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-    background-color: rgb(129, 163, 125);
+  background-color: #e8e2d5; /* Cor das laterais (fora das divisórias marrons) */
+  margin: 0;
+  padding: 0;
 }
+
+/* Coluna central verde com divisórias marrons contínuas (efeito | texto |) */
+.container {
+  background-color: #82a376; /* Fundo verde apenas na parte central */
+  max-width: 800px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 30px;
+  box-sizing: border-box;
+  border-left: 4px solid #5c4033;
+  border-right: 4px solid #5c4033;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 0;
+}
+
 .menu {
-display: flex;
-justify-content: center;
-gap: 2rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
 }
+
 nav a {
   background-color: #5C4033; 
   color: #FFFFFF;           
@@ -16,30 +41,21 @@ nav a {
   transition: 0.3s;          
 }
 
-
 nav a:hover,
 nav a:focus {
   background-color: #3E2723; 
-  outline: 2px solid #D7CCC8; }
-
-.foto{
-    width: 200px;
-    height: 190px;
-    border-radius: 90%;
-    object-fit: cover;
-
-    display: block;
-    margin-top: 30px;      
-    margin-left: auto;    
-    margin-right: auto; 
+  outline: 2px solid #D7CCC8; 
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-h1 {
-  text-align: center;
+.foto {
+  width: 200px;
+  height: 190px;
+  border-radius: 90%;
+  object-fit: cover;
+  display: block;
+  margin-top: 30px;      
+  margin-left: auto;    
+  margin-right: auto; 
 }
 
 .sobre {
@@ -63,8 +79,6 @@ h1 {
   font-size: 1.1rem;
   color: #1f2937;
 }
-
-
 
 .secao {
   text-align: center;
@@ -101,9 +115,9 @@ h1 {
   color: #0e4b1e;
   font-weight: bold;
   text-decoration: none;
-  margin: 0 12px; /* Dá o espaçamento entre os 3 links */
+  margin: 0 12px;
 }
 
 .links-contato a:hover {
-  text-decoration: underline; /* Mostra o sublinhado só quando passa o mouse */
+  text-decoration: underline;
 }
