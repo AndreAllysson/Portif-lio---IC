@@ -247,3 +247,18 @@ nav a:focus {
   background-color: #0e4b1e;
   border-color: #082e12;
 }
+
+.relogio {
+  background-color: #e8e2d5;
+  color: #5c4033;
+  border: 2px solid #5c4033;
+  border-radius: 8px;
+  padding: 6px 16px;
+  font-family: monospace, sans-serif;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-align: center;
+  width: fit-content;
+  margin: 20px auto 0 auto;
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.12);
+}
