@@ -17,10 +17,9 @@ Nesta seção, listei e descrevi brevemente os principais projetos dos quais par
 3. **Projetos 1** — *Nosso projeto do primeiro período aqui do CESAR, nosso projeto tem como base um semáforo que ajude pessoas com deficiências visuais a entender a melhor hora de atravessar uma rua.* 
 
 
-<!-- ## Contatos
+## Contatos
 Caso queira trocar ideias sobre tecnologia, projetos ou oportunidades, minhas principais redes profissionais estão reunidas no rodapé da página:
 
-- **LinkedIn:** [Seu Nome](https://linkedin.com/in/seu-usuario)
-- **GitHub:** [@seu-usuario](https://github.com/seu-usuario)
-- **E-mail:** seu.email@exemplo.com --> 
+- **LinkedIn:** [andre-allysson](https://www.linkedin.com/in/andre-allysson/)
+- **E-mail:** andreallysson004@gmail.com
 
